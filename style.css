@@ -71,11 +71,12 @@ section.quote { background: var(--blush); padding: 1.5rem; }
 /* Blossom photo (D) behind the quote, softened so the text stays readable.
    ponytail: hotlinked from Unsplash like the band photo; save into assets/ before launch */
 section.quote.blossom {
-  background: linear-gradient(rgba(250,246,241,.72), rgba(250,246,241,.72)),
+  background: linear-gradient(rgba(250,246,241,.45), rgba(250,246,241,.45)),
     url(https://images.unsplash.com/photo-1648890242595-003d8048ab94?w=2000&q=80&auto=format&fit=crop) center / cover;
   padding: 5rem 1.5rem;
 }
-.blossom blockquote { font-weight: 600; }
+/* Cream glow keeps the words legible now that the photo is less faded */
+.blossom blockquote { font-weight: 600; text-shadow: 0 0 4px var(--cream), 0 0 14px var(--cream), 0 0 14px var(--cream); }
 .blossom cite { color: var(--ink); }
 
 /* Publications list */
